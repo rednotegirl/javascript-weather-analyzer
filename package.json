@@ -1,0 +1,12 @@
+{
+  "name": "javascript-weather-analyzer",
+  "version": "1.0.0",
+  "description": "Simple weather data analyzer",
+  "main": "weather_analyzer.js",
+  "scripts": {
+    "start": "node weather_analyzer.js"
+  },
+  "keywords": ["weather", "data-analysis", "cli"],
+  "author": "Sarah Mitchell",
+  "license": "MIT"
+}
